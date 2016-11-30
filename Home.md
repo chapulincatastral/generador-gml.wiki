@@ -4,11 +4,14 @@ Este complemento permite exportar desde AutoCAD ficheros en formato GML Inspire 
 
 # Características
 
-Trabaja directamente desde AutoCad, no es necesario exportar s DXF y convertirlo
-Permite nombrar las  parcelas, ya sea con referencias catastrales para parcelas que conservan la referencia o , para nuevas parcelas, nombres de parcelas usados en el protocolo de segregación o reparcelación.
-Soporta parcelas con "islas" o diseminados.
-Es compatible con versiones antiguas de AutoCad. Hay una versión para ACad14 y anteriores.
+* Trabaja **directamente desde AutoCad**, no es necesario exportar s DXF y convertirlo
+* Permite **nombrar las  parcelas**, ya sea con referencias catastrales para parcelas que conservan la referencia o , para nuevas parcelas, nombres de parcelas usados en el protocolo de segregación o re-parcelación.
+* Soporta parcelas con "_**islas**_" o diseminados.
+* Es compatible con **versiones antiguas** de AutoCad. Hay una versión para ACad14 y anteriores.
 
 # Uso
 
 Para utilizarlo hay que incluir el script en autocad desde el menú de _herramientas_.
+
+# Ejemplos
+Hay un par de ejemplos de uso en youtube.
