@@ -7,11 +7,13 @@ Este complemento permite exportar desde AutoCAD ficheros en formato GML Inspire 
 * Trabaja **directamente desde AutoCad**, no es necesario exportar s DXF y convertirlo
 * Permite **nombrar las  parcelas**, ya sea con referencias catastrales para parcelas que conservan la referencia o , para nuevas parcelas, nombres de parcelas usados en el protocolo de segregación o re-parcelación.
 * Soporta parcelas con "_**islas**_" o diseminados.
-* Es compatible con modernas y **versiones antiguas** de AutoCad 
+* Es compatible con todas las versiones de de AutoCad, versdiones modernas y **versiones antiguas**  
 
 # Uso.
 Para utilizarlo hay que incluir el script en AutoCad desde el menú de _herramientas_.
-Las polilíneas que definen las parcelas o los perímetros de los edificios han de ser ser convertidas a polilíneas cerradas, para lo cual se recomienda el uso del comando polcont. Mejor ver los videos demostrativos.
+También hay que ir a las _opciones_ de AutoCad y añadir el directorio donde está el fichero  GML_EDIFICIO.dcl a la lista de directorios: "_Opciones de AutoCad_"-> "_Ruta de búsqueda de archivo de soporte_"
+La cartografía de partida hay que descargarla desde la Sede Electrónica del Catastro.
+Las polilíneas que definen las parcelas o los perímetros de los edificios han de ser ser convertidas a polilíneas cerradas, para lo cual se recomienda el uso del comando polcont. Mejor ver los videos demostrativos de los ejemplos.
 
 # Ejemplos.
 Hay un par de ejemplos de uso en youtube.
